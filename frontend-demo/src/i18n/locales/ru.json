@@ -1,0 +1,105 @@
+{
+  "app": {
+    "brand": "SIVA",
+    "brandSubtitle": "Система управления отелем"
+  },
+  "language": {
+    "label": "Выбрать язык",
+    "uz": "O‘zbekcha",
+    "en": "English",
+    "ru": "Русский"
+  },
+  "demo": {
+    "badge": "President Tech Award 2026",
+    "synthetic": "Публичное демо · синтетические данные"
+  },
+  "header": {
+    "eyebrow": "Операции отеля сегодня",
+    "title": "Календарь номеров",
+    "description": "Управляйте загрузкой, заездами, выездами и готовностью номеров в одном рабочем окне.",
+    "hotelName": "SIVA Demo Hotel",
+    "location": "Самарканд, Узбекистан"
+  },
+  "actions": {
+    "previousPeriod": "Предыдущий период",
+    "nextPeriod": "Следующий период",
+    "today": "Сегодня",
+    "refresh": "Обновить данные",
+    "selectDate": "Выбрать начальную дату",
+    "viewDays": "{{count}} дней",
+    "close": "Закрыть",
+    "retry": "Повторить"
+  },
+  "summary": {
+    "sectionLabel": "Операционный статус",
+    "occupancy": "Загрузка",
+    "occupancyHint": "{{occupied}} из {{sellable}} доступных номеров",
+    "arrivals": "Заезды сегодня",
+    "arrivalsHint": "Ожидается броней: {{count}}",
+    "departures": "Выезды сегодня",
+    "departuresHint": "Запланировано выездов: {{count}}",
+    "available": "Свободные номера",
+    "availableHint": "Готовы к продаже сейчас",
+    "attention": "Требуют внимания",
+    "attentionHint": "Уборка или ремонт"
+  },
+  "chart": {
+    "title": "Живая шахматка",
+    "description": "Выберите цветной блок брони, чтобы открыть подробности.",
+    "room": "Номер",
+    "available": "Свободно",
+    "roomTypeCount": "Номеров: {{count}}",
+    "bookingAria": "{{guest}}, номер {{room}}, с {{start}} по {{end}}, {{status}}",
+    "emptyAria": "Номер {{room}}, {{date}} — свободно",
+    "loading": "Загрузка календаря номеров",
+    "updated": "Обновлено в {{time}}",
+    "noBookings": "В этом периоде нет броней"
+  },
+  "status": {
+    "confirmed": "Подтверждено",
+    "arriving": "Заезд сегодня",
+    "checkedIn": "Проживает",
+    "checkedOut": "Выехал"
+  },
+  "housekeeping": {
+    "ready": "Готов",
+    "cleaning": "Уборка",
+    "inspection": "Проверка",
+    "outOfOrder": "На ремонте"
+  },
+  "roomTypes": {
+    "standard": "Стандарт",
+    "deluxe": "Делюкс",
+    "family": "Семейный",
+    "suite": "Люкс"
+  },
+  "details": {
+    "title": "Детали бронирования",
+    "reservation": "Номер бронирования",
+    "guest": "Гость",
+    "stay": "Период проживания",
+    "room": "Номер и категория",
+    "source": "Источник брони",
+    "balance": "Остаток к оплате",
+    "guests": "Гости",
+    "guestCount": "Взрослых: {{adults}} · детей: {{children}}",
+    "nightCount": "Ночей: {{count}}",
+    "syntheticNotice": "Эта запись создана для демонстрации и не относится к реальному гостю."
+  },
+  "sources": {
+    "direct": "Напрямую",
+    "website": "Веб-сайт",
+    "travelAgency": "Турагентство",
+    "corporate": "Корпоративный"
+  },
+  "errors": {
+    "title": "Не удалось показать данные",
+    "description": "Попробуйте загрузить демонстрационные данные ещё раз.",
+    "unexpectedTitle": "Произошла непредвиденная ошибка",
+    "unexpectedDescription": "Перезагрузите демонстрацию и попробуйте снова.",
+    "reload": "Перезагрузить демонстрацию"
+  },
+  "footer": {
+    "readOnly": "Демонстрационный режим · реальные данные не сохраняются"
+  }
+}

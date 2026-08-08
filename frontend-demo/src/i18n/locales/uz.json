@@ -1,0 +1,105 @@
+{
+  "app": {
+    "brand": "SIVA",
+    "brandSubtitle": "Hotel boshqaruv tizimi"
+  },
+  "language": {
+    "label": "Tilni tanlash",
+    "uz": "O‘zbekcha",
+    "en": "English",
+    "ru": "Русский"
+  },
+  "demo": {
+    "badge": "President Tech Award 2026",
+    "synthetic": "Ochiq demo · sintetik ma’lumotlar"
+  },
+  "header": {
+    "eyebrow": "Bugungi mehmonxona operatsiyalari",
+    "title": "Xonalar taqvimi",
+    "description": "Bandlik, kelish-ketish va xona tayyorligini bitta operatsion oynada boshqaring.",
+    "hotelName": "SIVA Demo Hotel",
+    "location": "Samarqand, O‘zbekiston"
+  },
+  "actions": {
+    "previousPeriod": "Oldingi davr",
+    "nextPeriod": "Keyingi davr",
+    "today": "Bugun",
+    "refresh": "Ma’lumotlarni yangilash",
+    "selectDate": "Boshlanish sanasini tanlash",
+    "viewDays": "{{count}} kun",
+    "close": "Yopish",
+    "retry": "Qayta urinish"
+  },
+  "summary": {
+    "sectionLabel": "Operatsion holat",
+    "occupancy": "Bandlik",
+    "occupancyHint": "{{occupied}} / {{sellable}} sotiladigan xona",
+    "arrivals": "Bugun keladi",
+    "arrivalsHint": "{{count}} ta bron kutilmoqda",
+    "departures": "Bugun ketadi",
+    "departuresHint": "{{count}} ta chiqish rejalangan",
+    "available": "Bo‘sh xonalar",
+    "availableHint": "Hozir sotuvga tayyor",
+    "attention": "E’tibor kerak",
+    "attentionHint": "Tozalash yoki ta’mirda"
+  },
+  "chart": {
+    "title": "Jonli Tape Chart",
+    "description": "Bron tafsilotlarini ko‘rish uchun rangli blokni tanlang.",
+    "room": "Xona",
+    "available": "Bo‘sh",
+    "roomTypeCount": "{{count}} xona",
+    "bookingAria": "{{guest}}, {{room}}-xona, {{start}} dan {{end}} gacha, {{status}}",
+    "emptyAria": "{{room}}-xona, {{date}} — bo‘sh",
+    "loading": "Xonalar taqvimi yuklanmoqda",
+    "updated": "Yangilandi: {{time}}",
+    "noBookings": "Bu davrda bronlar yo‘q"
+  },
+  "status": {
+    "confirmed": "Tasdiqlangan",
+    "arriving": "Bugun keladi",
+    "checkedIn": "Mehmon joylashgan",
+    "checkedOut": "Chiqib ketgan"
+  },
+  "housekeeping": {
+    "ready": "Tayyor",
+    "cleaning": "Tozalanmoqda",
+    "inspection": "Tekshiruvda",
+    "outOfOrder": "Ta’mirda"
+  },
+  "roomTypes": {
+    "standard": "Standart",
+    "deluxe": "Deluxe",
+    "family": "Oilaviy",
+    "suite": "Lyuks"
+  },
+  "details": {
+    "title": "Bron tafsilotlari",
+    "reservation": "Bron raqami",
+    "guest": "Mehmon",
+    "stay": "Yashash muddati",
+    "room": "Xona va turi",
+    "source": "Bron manbasi",
+    "balance": "Qoldiq to‘lov",
+    "guests": "Mehmonlar",
+    "guestCount": "{{adults}} katta · {{children}} bola",
+    "nightCount": "{{count}} tun",
+    "syntheticNotice": "Bu yozuv namoyish uchun yaratilgan va haqiqiy mehmonga tegishli emas."
+  },
+  "sources": {
+    "direct": "To‘g‘ridan-to‘g‘ri",
+    "website": "Veb-sayt",
+    "travelAgency": "Sayohat agentligi",
+    "corporate": "Korporativ"
+  },
+  "errors": {
+    "title": "Ma’lumotlarni ko‘rsatib bo‘lmadi",
+    "description": "Demo ma’lumotlarini qayta yuklab ko‘ring.",
+    "unexpectedTitle": "Kutilmagan xatolik yuz berdi",
+    "unexpectedDescription": "Namoyish oynasini qayta yuklab, yana urinib ko‘ring.",
+    "reload": "Oynani qayta yuklash"
+  },
+  "footer": {
+    "readOnly": "Namoyish rejimi · hech qanday haqiqiy ma’lumot saqlanmaydi"
+  }
+}

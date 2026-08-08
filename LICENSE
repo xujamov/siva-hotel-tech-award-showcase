@@ -1,0 +1,50 @@
+SIVA HOTEL PMS SHOWCASE EVALUATION LICENSE
+Version 1.0 — 9 August 2026
+
+Copyright (c) 2026 SIVA LLC.
+All rights reserved.
+
+1. Purpose
+
+This repository is made publicly viewable solely to support technical review,
+demonstration, and evaluation of the SIVA Hotel PMS project, including review
+connected with the President Tech Award.
+
+2. Limited permission
+
+An evaluator may view the source, clone it, build it, run it locally, and make
+temporary local modifications strictly as needed to test or evaluate the
+showcase. This permission is personal, non-exclusive, non-transferable, and
+revocable. Temporary copies and modifications must not be published or shared
+outside the evaluator's review process.
+
+3. Restrictions
+
+Except for the limited permission above, no permission is granted to copy,
+modify, distribute, sublicense, sell, commercialize, host, deploy in production,
+create derivative products from, or otherwise exploit any part of this
+repository. Public availability of the source does not make it open source.
+
+4. Data, names, and omitted systems
+
+The included data is synthetic and provided only for demonstration. No rights
+are granted in SIVA names, marks, product identity, non-public software,
+datasets, documentation, or systems that are not included in this repository.
+
+5. Contributions
+
+Unless a separate written agreement states otherwise, any accepted contribution
+is provided under this same license. Do not submit material that you do not have
+the right to contribute.
+
+6. No warranty
+
+THE SHOWCASE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, TITLE, AND NON-INFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED BY LAW,
+THE AUTHORS ARE NOT LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING
+FROM THE SHOWCASE OR ITS USE.
+
+7. Reservation of rights
+
+All rights not expressly granted in this license are reserved.

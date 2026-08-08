@@ -1,0 +1,73 @@
+# Environment and local configuration
+.env
+.env.*
+.envrc
+*.local
+
+# Secrets, certificates, and keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+
+# Node / Vite
+node_modules/
+dist/
+.vite/
+.cache/
+coverage/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Scala / sbt / JVM
+target/
+project/target/
+project/project/
+.bsp/
+.metals/
+.scala-build/
+.bloop/
+.ammonite/
+*.class
+*.jar
+hs_err_pid*
+
+# Test and analysis output
+test-results/
+playwright-report/
+.nyc_output/
+junit.xml
+
+# Databases, dumps, and generated archives
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.bak
+*.tar
+*.tar.gz
+*.zip
+
+# Logs and runtime state
+*.log
+logs/
+tmp/
+temp/
+*.pid
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~

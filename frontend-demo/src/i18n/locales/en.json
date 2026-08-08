@@ -1,0 +1,105 @@
+{
+  "app": {
+    "brand": "SIVA",
+    "brandSubtitle": "Hotel management system"
+  },
+  "language": {
+    "label": "Select language",
+    "uz": "O‘zbekcha",
+    "en": "English",
+    "ru": "Русский"
+  },
+  "demo": {
+    "badge": "President Tech Award 2026",
+    "synthetic": "Public demo · synthetic data"
+  },
+  "header": {
+    "eyebrow": "Today’s hotel operations",
+    "title": "Room calendar",
+    "description": "Manage occupancy, arrivals, departures and room readiness from one operational view.",
+    "hotelName": "SIVA Demo Hotel",
+    "location": "Samarkand, Uzbekistan"
+  },
+  "actions": {
+    "previousPeriod": "Previous period",
+    "nextPeriod": "Next period",
+    "today": "Today",
+    "refresh": "Refresh data",
+    "selectDate": "Select start date",
+    "viewDays": "{{count}} days",
+    "close": "Close",
+    "retry": "Try again"
+  },
+  "summary": {
+    "sectionLabel": "Operational status",
+    "occupancy": "Occupancy",
+    "occupancyHint": "Sellable rooms occupied: {{occupied}} / {{sellable}}",
+    "arrivals": "Arriving today",
+    "arrivalsHint": "Expected reservations: {{count}}",
+    "departures": "Departing today",
+    "departuresHint": "Scheduled check-outs: {{count}}",
+    "available": "Available rooms",
+    "availableHint": "Ready to sell now",
+    "attention": "Needs attention",
+    "attentionHint": "Cleaning or maintenance"
+  },
+  "chart": {
+    "title": "Live Tape Chart",
+    "description": "Select a coloured reservation block to view its details.",
+    "room": "Room",
+    "available": "Available",
+    "roomTypeCount": "Rooms: {{count}}",
+    "bookingAria": "{{guest}}, room {{room}}, {{start}} to {{end}}, {{status}}",
+    "emptyAria": "Room {{room}}, {{date}} — available",
+    "loading": "Loading the room calendar",
+    "updated": "Updated at {{time}}",
+    "noBookings": "No reservations in this period"
+  },
+  "status": {
+    "confirmed": "Confirmed",
+    "arriving": "Arriving today",
+    "checkedIn": "Checked in",
+    "checkedOut": "Checked out"
+  },
+  "housekeeping": {
+    "ready": "Ready",
+    "cleaning": "Cleaning",
+    "inspection": "Inspection",
+    "outOfOrder": "Out of order"
+  },
+  "roomTypes": {
+    "standard": "Standard",
+    "deluxe": "Deluxe",
+    "family": "Family",
+    "suite": "Suite"
+  },
+  "details": {
+    "title": "Reservation details",
+    "reservation": "Reservation number",
+    "guest": "Guest",
+    "stay": "Stay",
+    "room": "Room and type",
+    "source": "Booking source",
+    "balance": "Balance due",
+    "guests": "Guests",
+    "guestCount": "Adults: {{adults}} · Children: {{children}}",
+    "nightCount": "Nights: {{count}}",
+    "syntheticNotice": "This record is generated for demonstration and does not belong to a real guest."
+  },
+  "sources": {
+    "direct": "Direct",
+    "website": "Website",
+    "travelAgency": "Travel agency",
+    "corporate": "Corporate"
+  },
+  "errors": {
+    "title": "Unable to show the data",
+    "description": "Try loading the demo data again.",
+    "unexpectedTitle": "Something unexpected happened",
+    "unexpectedDescription": "Reload the showcase and try again.",
+    "reload": "Reload showcase"
+  },
+  "footer": {
+    "readOnly": "Showcase mode · no real data is stored"
+  }
+}
